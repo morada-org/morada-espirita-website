@@ -25,6 +25,7 @@ Previews: `previews/<id>/slide-01.png` (regerar com
 | `lua` | Lua | Fundo escuro com foto em círculo saindo pelo canto; noite e oração | 1080×1350 | Exige foto |
 | `versos` | Versos | Prece ou texto em versos centralizados, um por linha | 1080×1350 | Foto pequena opcional |
 | `vidro` | Vidro | Foto com cor natural e a frase numa faixa branca translúcida com efeito vidro fosco | 1080×1350 | Exige foto com detalhe |
+| `evangelho-relogio` | Relógio | Aviso do dia e hora do Evangelho online: a hora em letra enorme, relógio de linhas brancas ao fundo e véu de uma cor por dia sobre foto de rosas (nível 2 · Expressivo) | 1080×1350 | Foto de rosas ao fundo (`campo-de-rosas-luz.jpg`) |
 
 ## Galeria
 
@@ -62,6 +63,7 @@ Previews: `previews/<id>/slide-01.png` (regerar com
 | noite, oração, silêncio, "antes de dormir" | `lua` |
 | prece, Pai Nosso, Prece de Cáritas, texto com cadência em 3–5 partes | `versos` |
 | foto colorida que não deve ser tingida (flores, campo, borboletas); frase curta ou média | `vidro` |
+| aviso do Evangelho online (dia, hora, site) | `evangelho-relogio` |
 
 **Ritmo de feed:** não repetir o mesmo template em dois posts seguidos; alternar fundo claro
 (`arco`, `colagem`, `dividido`, `palavra`, `pagina`, `horizonte`, `pergunta`, `versos`, `vidro`) com escuro

@@ -1,6 +1,6 @@
 # Posts do Instagram
 
-Última atualização: 2026-10-29
+Última atualização: 2026-12-18
 
 Painéis de `jesus/jesus.png` já usados: todos os 10 (posts 12 a 21). Painéis da `Colagem Devocional da Vida de Jesus.png`: todos os 10 (posts 22 a 31). Painéis de `Jesus em Dez Momentos Sagrados.png`: todos os 10 (posts 57 a 66). Painéis da `Colagem Cinemática da Jornada de Jesus.png`: 5, barco na tempestade e homem amparado (posts 91 a 93). Daqui em diante, repetir painel com intervalo de pelo menos 4 domingos.
 
@@ -104,6 +104,9 @@ Status: 🔵 pendente/revisar · 🟡 aprovado · 🟢 postado · 🔴 descartad
 | post-92 | 2026-10-27 | `dividido` | Tive fome, e vocês me deram de comer | 🔵 |
 | post-93 | 2026-10-27 | `dividido` | O que vocês deixaram de fazer | 🔵 |
 | post-94 | 2026-10-29 | `foto-plena` | 46 anos da Morada | 🟢 |
+| post-104 | 2026-12-18 | `evangelho-relogio` | Evangelho online: quarta-feira, 14h | 🔵 |
+| post-105 | 2026-12-18 | `evangelho-relogio` | Evangelho online: quinta-feira, 20h | 🔵 |
+| post-106 | 2026-12-18 | `evangelho-relogio` | Evangelho online: sábado, 15h | 🔵 |
 
 ## post-01 — Consolação · Uma palavra para iniciar a semana
 
@@ -579,3 +582,9 @@ Status: 🔵 pendente/revisar · 🟡 aprovado · 🟢 postado · 🔴 descartad
 
 - **Aniversário:** fundação em 29/10/1980. Legenda mais calorosa que o padrão (com emojis), a pedido da casa, como a do ano passado.
 - **Imagem:** `Buquê Celestial de Três Rosas.png` (rosas branca, azul e rosa sobre céu), enviada pela casa. Véu azul no alto para o texto.
+
+## post-104 a post-106 — Evangelho online (quarta, quinta e sábado)
+
+- **Template `evangelho-relogio`.** **Fundo claro e letras escuras**, uma cor por dia: azul-claro `#cfe8fb` com azul `#002e5a` (quarta), rosa-claro `#fbdcec` com vinho `#6e0d3f` e rosa `#a01560` (quinta), creme-ouro `#fbeab8` com marrom `#4f3806` e ouro `#8a6212` (sábado). Frase no alto: `Acompanhe o Evangelho online da Morada`. **Fundo:** foto de campo de rosas com raios de sol (`assets/images/campo-de-rosas-luz.jpg`, enviada pela casa) com véu da cor do dia, forte no alto e em degradê até sumir na base, onde a foto aparece com as cores originais. Assinatura no alto, sobre o véu.
+- **Ideia:** a hora em letra enorme (Aleo 700, 560px) e um relógio de linhas brancas ao fundo, cortado no canto, com os ponteiros marcando a hora do dia (14h, 20h, 15h).
+- **Legenda:** a mesma nos três, fornecida pela casa: o link, o aviso de que o vídeo fica 30 minutos no ar e as orientações do Evangelho online (cesta de vibração, flor, água fluidificada). Texto copiado como veio, sem correções.

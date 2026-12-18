@@ -47,6 +47,7 @@ Evangelização. Boa parte tem mais de 60 anos: letra grande, contraste alto, fr
 | `lua` | Noite e oração, foto em círculo sobre fundo escuro |
 | `versos` | Prece ou texto em versos, um por linha |
 | `vidro` | Foto com cor natural + faixa de vidro fosco branca atrás da frase |
+| `evangelho-relogio` | Aviso do dia e da hora do Evangelho online: hora enorme, relógio ao fundo e véu colorido sobre foto de rosas |
 
 ## Tipos de post
 
@@ -172,6 +173,7 @@ Campo `"tags"` do `meta.json`: viram pills de filtro na galeria. Use exatamente 
 | `segunda` · `terça` · `sexta` · `domingo` | Dia do calendário semanal (ver "Datas e frequência") |
 | `autores espíritas` | Frases de autores espíritas (sexta) |
 | `Jesus` | Frases de Jesus, perícopes do Novo Testamento (domingo) |
+| `Evangelho online` | Avisos do Evangelho online (template `evangelho-relogio`), com a tag do dia: `quarta`, `quinta` ou `sábado` |
 
 Todo post leva a tag da fonte e a do dia. Tag nova só quando surgir uma categoria nova; registre aqui.
 
