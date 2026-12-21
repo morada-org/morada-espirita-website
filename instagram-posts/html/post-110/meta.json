@@ -1,0 +1,20 @@
+{
+  "title": "Aviso: hoje não teremos atividades",
+  "date": "2026-12-22",
+  "type": "single",
+  "template": "evangelho-relogio",
+  "tags": [
+    "Evangelho online",
+    "aviso"
+  ],
+  "format": "1080x1350",
+  "slides": [
+    {
+      "file": "slide-01.html",
+      "title": "Aviso",
+      "description": "Aviso genérico: hoje não teremos atendimento nem Evangelho online"
+    }
+  ],
+  "caption": "Queridos irmãos, um aviso importante:\n\nHoje não teremos atendimento presencial nem Evangelho online.\n\nRetornamos em nossos próximos dias de atividades. Acompanhe as novidades por aqui.\n\nQue Deus abençoe a todos. 💙",
+  "hashtags": []
+}

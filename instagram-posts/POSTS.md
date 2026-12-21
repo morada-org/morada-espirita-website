@@ -109,6 +109,8 @@ Status: 🔵 pendente/revisar · 🟡 aprovado · 🟢 postado · 🔴 descartad
 | post-106 | 2026-12-18 | `evangelho-relogio` | Evangelho online: sábado, 15h | 🔵 |
 | post-107 | 2026-12-25 | sem template | Natal: Desejamos um abençoado Natal | 🔵 |
 | post-108 | 2027-01-01 | sem template | Ano Novo: 2 Coríntios 5.17 | 🔵 |
+| post-109 | 2026-12-22 | `evangelho-relogio` | Aviso: sem atendimento e sem Evangelho online (24 e 31/12) | 🔵 |
+| post-110 | 2026-12-22 | `evangelho-relogio` | Aviso genérico: hoje não teremos atividades | 🔵 |
 
 ## post-01 — Consolação · Uma palavra para iniciar a semana
 
@@ -602,3 +604,15 @@ Status: 🔵 pendente/revisar · 🟡 aprovado · 🟢 postado · 🔴 descartad
 - **Sem template** (composição própria, como o post-107): aquarela de Jesus com a pomba ao amanhecer, enviada pela casa (1055×1491), ocupando o slide; véu creme `#fbf3e4` em degradê na base.
 - **Texto:** `Feliz Ano Novo` em Dancing Script 700 128px (`Ano Novo` em rosa `#a01560`), 2 Coríntios 5.17 (NVI, conferido no PDF: `Se alguém está em Cristo, é nova criação. As coisas antigas já passaram; eis que surgiram coisas novas!`) em Aleo 500 36px. Assinatura no alto à direita, em tinta escura com halo claro.
 - **Legenda:** o versículo, um voto de renovação para 2027 e o desejo da casa. Publicar em 01/01.
+
+## post-109 — Aviso: sem atendimento e sem Evangelho online (24 e 31/12)
+
+- **Template `evangelho-relogio`, variação de aviso:** mesma foto de rosas e mesmo véu em degradê, mas em **verde-claro** `#def2da` (texto `#10331a`, datas `#2d6a35`), cor que não é de nenhum dia de Evangelho. O relógio dá lugar a um **calendário de linhas brancas** com o 24 e o 31 circulados (dezembro de 2026: as duas datas caem numa quinta-feira).
+- **Texto:** `Aviso da Morada`, `Quinta-feira`, `24 e 31` (Aleo 700, 296px), `de dezembro` e a pílula `Sem atendimento e sem Evangelho online`.
+- **Legenda:** aviso de que nas quintas 24 e 31/12 não há atendimento presencial nem Evangelho online, que nos demais dias tudo segue normal, e votos de Natal e Ano Novo. Sem data de retorno (a casa informou só os dois dias). Publicar em 22/12.
+
+## post-110 — Aviso genérico: hoje não teremos atividades
+
+- **Template `evangelho-relogio`, variação de aviso** (mesma do post-109, verde-claro `#def2da`), **sem data nem dia da semana**, para ser reaproveitado em qualquer dia sem atendimento e sem Evangelho online. O calendário de linhas brancas fica vazio, sem destaque.
+- **Texto:** `Aviso da Morada`, `Hoje` (Aleo 700, 400px), `não teremos atividades` e a pílula `Sem atendimento e sem Evangelho online`.
+- **Legenda:** aviso genérico, sem datas; diz que a casa retorna nos próximos dias de atividades. Postar no próprio dia.
