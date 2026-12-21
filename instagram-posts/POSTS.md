@@ -108,6 +108,7 @@ Status: 🔵 pendente/revisar · 🟡 aprovado · 🟢 postado · 🔴 descartad
 | post-105 | 2026-12-18 | `evangelho-relogio` | Evangelho online: quinta-feira, 20h | 🔵 |
 | post-106 | 2026-12-18 | `evangelho-relogio` | Evangelho online: sábado, 15h | 🔵 |
 | post-107 | 2026-12-25 | sem template | Natal: Desejamos um abençoado Natal | 🔵 |
+| post-108 | 2027-01-01 | sem template | Ano Novo: 2 Coríntios 5.17 | 🔵 |
 
 ## post-01 — Consolação · Uma palavra para iniciar a semana
 
@@ -595,3 +596,9 @@ Status: 🔵 pendente/revisar · 🟡 aprovado · 🟢 postado · 🔴 descartad
 - **Sem template** (composição própria, pedido da casa): aquarela da Sagrada Família com um anjo de asas abertas, enviada pela casa (848×1264), ampliada ~1,27× e ocupando o slide; véu creme `#fbf3e4` em degradê na base, onde ficam o fio rosa e a frase.
 - **Texto:** `Desejamos um abençoado Natal` em Dancing Script 700 112px, manuscrita, entrelinha .82 (fora do par Aleo/Archivo a pedido da casa), com `abençoado` em itálico rosa `#a01560`, e abaixo Lucas 2.11 (NVI: `Hoje, na cidade de Davi, lhes nasceu o Salvador, que é Cristo, o Senhor.`, Aleo 500 34px) com a referência em rosa. Assinatura em branco no alto, sobre o céu escuro (30px).
 - **Legenda:** Lucas 2.10-14 (NVI, que traz `boas novas`, conferido no PDF) e o voto de Natal. Publicar em 25/12.
+
+## post-108 — Ano Novo: 2 Coríntios 5.17
+
+- **Sem template** (composição própria, como o post-107): aquarela de Jesus com a pomba ao amanhecer, enviada pela casa (1055×1491), ocupando o slide; véu creme `#fbf3e4` em degradê na base.
+- **Texto:** `Feliz Ano Novo` em Dancing Script 700 128px (`Ano Novo` em rosa `#a01560`), 2 Coríntios 5.17 (NVI, conferido no PDF: `Se alguém está em Cristo, é nova criação. As coisas antigas já passaram; eis que surgiram coisas novas!`) em Aleo 500 36px. Assinatura no alto à direita, em tinta escura com halo claro.
+- **Legenda:** o versículo, um voto de renovação para 2027 e o desejo da casa. Publicar em 01/01.
