@@ -1,6 +1,6 @@
 # Posts do Instagram
 
-Última atualização: 2026-12-18
+Última atualização: 2026-12-21
 
 Painéis de `jesus/jesus.png` já usados: todos os 10 (posts 12 a 21). Painéis da `Colagem Devocional da Vida de Jesus.png`: todos os 10 (posts 22 a 31). Painéis de `Jesus em Dez Momentos Sagrados.png`: todos os 10 (posts 57 a 66). Painéis da `Colagem Cinemática da Jornada de Jesus.png`: 5, barco na tempestade e homem amparado (posts 91 a 93). Daqui em diante, repetir painel com intervalo de pelo menos 4 domingos.
 
@@ -107,6 +107,7 @@ Status: 🔵 pendente/revisar · 🟡 aprovado · 🟢 postado · 🔴 descartad
 | post-104 | 2026-12-18 | `evangelho-relogio` | Evangelho online: quarta-feira, 14h | 🔵 |
 | post-105 | 2026-12-18 | `evangelho-relogio` | Evangelho online: quinta-feira, 20h | 🔵 |
 | post-106 | 2026-12-18 | `evangelho-relogio` | Evangelho online: sábado, 15h | 🔵 |
+| post-107 | 2026-12-25 | sem template | Natal: Desejamos um abençoado Natal | 🔵 |
 
 ## post-01 — Consolação · Uma palavra para iniciar a semana
 
@@ -588,3 +589,9 @@ Status: 🔵 pendente/revisar · 🟡 aprovado · 🟢 postado · 🔴 descartad
 - **Template `evangelho-relogio`.** **Fundo claro e letras escuras**, uma cor por dia: azul-claro `#cfe8fb` com azul `#002e5a` (quarta), rosa-claro `#fbdcec` com vinho `#6e0d3f` e rosa `#a01560` (quinta), creme-ouro `#fbeab8` com marrom `#4f3806` e ouro `#8a6212` (sábado). Frase no alto: `Acompanhe o Evangelho online da Morada`. **Fundo:** foto de campo de rosas com raios de sol (`assets/images/campo-de-rosas-luz.jpg`, enviada pela casa) com véu da cor do dia, forte no alto e em degradê até sumir na base, onde a foto aparece com as cores originais. Assinatura no alto, sobre o véu.
 - **Ideia:** a hora em letra enorme (Aleo 700, 560px) e um relógio de linhas brancas ao fundo, cortado no canto, com os ponteiros marcando a hora do dia (14h, 20h, 15h).
 - **Legenda:** a mesma nos três, fornecida pela casa: o link, o aviso de que o vídeo fica 30 minutos no ar e as orientações do Evangelho online (cesta de vibração, flor, água fluidificada). Texto copiado como veio, sem correções.
+
+## post-107 — Natal: Desejamos um abençoado Natal
+
+- **Sem template** (composição própria, pedido da casa): aquarela da Sagrada Família com um anjo de asas abertas, enviada pela casa (848×1264), ampliada ~1,27× e ocupando o slide; véu creme `#fbf3e4` em degradê na base, onde ficam o fio rosa e a frase.
+- **Texto:** `Desejamos um abençoado Natal` em Dancing Script 700 112px, manuscrita, entrelinha .82 (fora do par Aleo/Archivo a pedido da casa), com `abençoado` em itálico rosa `#a01560`, e abaixo Lucas 2.11 (NVI: `Hoje, na cidade de Davi, lhes nasceu o Salvador, que é Cristo, o Senhor.`, Aleo 500 34px) com a referência em rosa. Assinatura em branco no alto, sobre o céu escuro (30px).
+- **Legenda:** Lucas 2.10-14 (NVI, que traz `boas novas`, conferido no PDF) e o voto de Natal. Publicar em 25/12.
